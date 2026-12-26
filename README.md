@@ -4,6 +4,10 @@ A Windows system tray application that maps game controller joystick input to mo
 
 Originally created for the Lenovo Legion Go, where one or both controllers can be detached from the main unit.
 
+## Demo
+
+![Settings window demo: toggling axis options, adjusting sensitivity and deadzone, switching to dual DirectInput mode, and resetting](docs/demo.gif)
+
 ## Features
 
 - **XInput support** - Works with Xbox controllers and compatible devices
